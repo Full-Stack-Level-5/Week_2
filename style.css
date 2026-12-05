@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main_section{
+    padding:20px;
+}
+nav{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    background:#F7F5EB;
+    border-radius: 20px;
+}
+
+.nav_list{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap:20px;
+    padding-right: 20px;
+}
+.nav_list button{
+    all: unset;
+}
+.company_logo img{
+    padding-left: 20px;
+    width:150px;
+}
+.company_logo{
+    display: flex;
+    align-items: center;
+}
+.main_body{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+aside{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    background: #F7F5EB;
+    text-align: center;
+    margin: 5px;
+    padding: 0;
+    min-height: calc(100vh - 60px);
+}
+.nav_list a{
+    text-decoration: none;
+    color:black;
+}
+aside li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    padding: 20px;
+}
+aside a{
+    text-decoration: none;
+    color:black;
+}
+.sub_body{
+    margin-top:25px;
+    margin-left:25px;
+    background: #F7F5EB;
+}
+.dashboard{
+    margin:5px;
+    display: grid;
+    grid-template-columns:1fr 3fr;
+    gap:20px;
+    padding:10px;
+}
+.doc h3{
+    padding-top:10px;
+    padding-bottom: 10px;
+}
+.vid video {
+    width: 300px;
+    padding: 15px;
+}
+
+.video_card {
+    display: inline-flex;
+    flex-direction: column;
+}
+
+.video_card h3 {
+    padding-left: 15px;
+    padding-bottom: 15px;
+}
+.dash{
+    display:none;
+}
+.documents{
+    display:grid;
+    grid-template-columns: 2fr 2fr;
+    padding:20px;
+}
+.documents img{
+    padding-left:70px;
+}
+
+.sub_body{
+    padding:10px;
+}
+.first_module{
+    margin-bottom:30px;
+}
+.second_module{
+    margin-bottom: 30px;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .main_body {
+        grid-template-columns: 1fr 3fr;
+    }
+
+    .vid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .main_section {
+        padding: 10px;
+    }
+
+    .main_body {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        min-height: auto;
+        margin: 5px 0;
+    }
+
+    aside ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    aside li {
+        padding: 10px;
+    }
+
+    .sub_body {
+        margin: 10px 0;
+    }
+
+    .vid {
+        grid-template-columns: 1fr;
+    }
+
+    .video_card video {
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .company_logo img {
+        width: 110px;
+    }
+
+    .nav_list {
+        gap: 12px;
+        padding-right: 10px;
+    }
+
+    .vid {
+        padding: 10px;
+    }
+
+    .vid h2 {
+        font-size: 20px;
+    }
+
+}
